@@ -1,0 +1,19 @@
+{
+  "name": "dermanex-clinic",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace=@dermanex/web",
+    "build": "npm run build --workspace=@dermanex/shared && npm run build --workspace=@dermanex/web",
+    "preview": "npm run preview --workspace=@dermanex/web",
+    "typecheck": "npm run typecheck --workspace=@dermanex/shared && npm run typecheck --workspace=@dermanex/web"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
+
