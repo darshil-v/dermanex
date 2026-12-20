@@ -26,3 +26,6 @@ Thumbs.db
 .vscode/*
 !.vscode/extensions.json
 .idea/
+
+02_database_drizzle_schema_roles_pg17_init.md
+dermanex_frontend_react_vite_phase_2_ui_scaffold.md
